@@ -12,6 +12,8 @@ const questions = [
 
 const answers = { matchWith: null, choices: [] };
 const app = document.getElementById("app");
+let followups = [];   // questions written by the AI
+let followupAnswers = [];
 
 function addButton(parent, label, onClick, className = "") {
   const button = document.createElement("button");
@@ -19,6 +21,35 @@ function addButton(parent, label, onClick, className = "") {
   button.className = className;
   button.onclick = onClick;
   parent.append(button);
+}
+
+async function loadFollowups() {
+  app.innerHTML = `<h2>Thinking about your answers...</h2>`;
+  try {
+    const response = await fetch("/api/followups", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ choices: answers.choices }),
+    });
+    if (!response.ok) throw new Error(response.status);
+    followups = (await response.json()).questions;
+    followupAnswers = [];
+    location.hash = "f1";
+  } catch (error) {
+    app.innerHTML = `<h2>The AI didn't answer.</h2>`;
+    addButton(app, "Try again", loadFollowups);
+  }
+}
+
+function showFollowup(n) {
+  app.innerHTML = `<p>Bonus question ${n + 1} of ${followups.length}</p><h2></h2><div class="row"></div>`;
+  app.querySelector("h2").textContent = followups[n]; // textContent is safe for AI text
+  ["Yes", "No"].forEach((reply) =>
+    addButton(app.querySelector(".row"), reply, () => {
+      followupAnswers[n] = { question: followups[n], reply };
+      location.hash = n + 1 < followups.length ? `f${n + 2}` : "result";
+    }));
+  addButton(app, "Go back", () => history.back(), "back");
 }
 
 function render() {
@@ -34,8 +65,12 @@ function render() {
       }));
     addButton(app, "Go back", () => history.back(), "back");
   } else if (page === "done" && answers.choices.length === questions.length) {
-    app.innerHTML = `<h2>Nice picks!</h2><p>Next, our AI will ask you a few yes or no questions.</p>`;
-    console.log(answers); // later: send this to the Python backend
+    loadFollowups();
+  } else if (page.startsWith("f") && followups[n]) {
+    showFollowup(n);
+  } else if (page === "result" && followupAnswers.length) {
+    app.innerHTML = `<h2>All done!</h2><p>Next step: finding your match.</p>`;
+    console.log(answers, followupAnswers);
   } else {
     app.innerHTML = `<h1>MARVEL</h1><div class="script">Crush Matcher</div>
       <p>Answer a few questions and find out who your heart picks.<br>Who should we match you with?</p>
@@ -44,6 +79,8 @@ function render() {
       addButton(app.querySelector(".row"), choice, () => {
         answers.matchWith = choice;
         answers.choices = [];
+        followups = [];
+        followupAnswers = [];
         location.hash = "q1";
       }));
   }
