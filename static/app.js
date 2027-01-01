@@ -13,21 +13,6 @@ const questions = [
 const answers = { matchWith: null, choices: [] };
 const app = document.getElementById("app");
 
-// Put your images in static/stickers/. A word sticker shows until the file exists.
-["POW!", "ZAP!", "BOOM!", "WOW!"].forEach((word, i) => {
-  const img = new Image();
-  img.className = `sticker s${i + 1}`;
-  img.alt = "";
-  img.onerror = () => {
-    const span = document.createElement("span");
-    span.className = img.className;
-    span.textContent = word;
-    img.replaceWith(span);
-  };
-  img.src = `stickers/${i + 1}.png`;
-  document.getElementById("stickers").append(img);
-});
-
 function addButton(parent, label, onClick, className = "") {
   const button = document.createElement("button");
   button.textContent = label;

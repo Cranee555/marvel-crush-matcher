@@ -18,15 +18,22 @@ button:hover, button:focus-visible { background: var(--red); border-color: var(-
 .row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .back { border: 0; text-decoration: underline; margin-top: 28px; }
 
-.sticker { position: fixed; width: clamp(80px, 14vw, 190px); filter: drop-shadow(0 0 0 #fff) drop-shadow(4px 5px 0 rgba(16,16,20,.2)); pointer-events: none; }
-span.sticker { width: auto; font: clamp(1.2rem, 3vw, 2.4rem) "Russo One", sans-serif; background: var(--yellow); border: 4px solid var(--ink); border-radius: 50%; padding: 18px 20px; }
-.s1 { left: 5vw; top: 18vh; rotate: -12deg; }
-.s2 { right: 5vw; top: 22vh; rotate: 10deg; }
-.s3 { left: 8vw; bottom: 7vh; rotate: 8deg; }
-.s4 { right: 8vw; bottom: 8vh; rotate: -9deg; }
-span.s2, span.s3 { background: var(--blue); color: #fff; }
+/* ===== STICKERS: change size and position here ===== */
+.sticker { position: absolute; height: auto; pointer-events: none; }
 
-@media (max-width: 900px) {
-  .s1, .s2 { display: none; }
-  .s3, .s4 { bottom: 2vh; }
+.sticker-left {        /* Black Widow */
+  width: 24.7vw;       /* size */
+  left: 2.6vw;         /* distance from the left edge */
+  top: 78px;           /* distance from the top */
+}
+
+.sticker-right {       /* Spider-Man */
+  width: 22.4vw;
+  right: 5vw;
+  top: 113px;
+}
+
+/* Narrow screens: hide stickers so they don't cover the text */
+@media (max-width: 1000px) {
+  .sticker { display: none; }
 }
