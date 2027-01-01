@@ -1,0 +1,32 @@
+:root { --red: #ed1d24; --ink: #101014; --yellow: #ffd23f; --blue: #2457d6; }
+* { box-sizing: border-box; margin: 0; }
+body { background: #fff; color: var(--ink); font-family: Montserrat, sans-serif; min-height: 100vh; overflow-x: hidden; }
+
+nav { display: flex; justify-content: space-between; align-items: center; padding: 24px 6vw; }
+nav a { font-family: "Russo One", sans-serif; color: var(--ink); text-decoration: none; border-bottom: 4px solid var(--red); }
+
+main { position: relative; z-index: 1; max-width: 640px; margin: 0 auto; padding: 8vh 24px 160px; text-align: center; }
+h1 { font: 400 clamp(3rem, 11vw, 6.5rem)/1 "Russo One", sans-serif; }
+h2 { font: 400 clamp(1.6rem, 5vw, 2.4rem)/1.2 "Russo One", sans-serif; margin-bottom: 32px; }
+.script { font: clamp(2.6rem, 8vw, 4.5rem) "Bonheur Royale", cursive; color: var(--red); }
+p { line-height: 1.6; margin: 16px 0 28px; }
+
+button { font: 600 1rem Montserrat, sans-serif; background: #fff; color: var(--ink); border: 2px solid var(--ink); padding: 16px 28px; cursor: pointer; }
+button:hover, button:focus-visible { background: var(--red); border-color: var(--red); color: #fff; }
+.options { display: grid; gap: 14px; }
+.options button { text-align: left; }
+.row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.back { border: 0; text-decoration: underline; margin-top: 28px; }
+
+.sticker { position: fixed; width: clamp(80px, 14vw, 190px); filter: drop-shadow(0 0 0 #fff) drop-shadow(4px 5px 0 rgba(16,16,20,.2)); pointer-events: none; }
+span.sticker { width: auto; font: clamp(1.2rem, 3vw, 2.4rem) "Russo One", sans-serif; background: var(--yellow); border: 4px solid var(--ink); border-radius: 50%; padding: 18px 20px; }
+.s1 { left: 5vw; top: 18vh; rotate: -12deg; }
+.s2 { right: 5vw; top: 22vh; rotate: 10deg; }
+.s3 { left: 8vw; bottom: 7vh; rotate: 8deg; }
+.s4 { right: 8vw; bottom: 8vh; rotate: -9deg; }
+span.s2, span.s3 { background: var(--blue); color: #fff; }
+
+@media (max-width: 900px) {
+  .s1, .s2 { display: none; }
+  .s3, .s4 { bottom: 2vh; }
+}
