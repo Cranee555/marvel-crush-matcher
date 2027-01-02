@@ -2,51 +2,331 @@
   {
     "name": "Kate Bishop",
     "group": "women",
-    "profile": "Enthusiastic, daring and optimistic. Blurts out jokes, jumps into adventures and helps before being asked."
+    "profile": "Enthusiastic, daring and optimistic. Blurts out jokes, jumps into adventures and helps before being asked.",
+    "image": "images (1).jpg"
   },
   {
     "name": "Sue Storm",
     "group": "women",
-    "profile": "Calm, firm and nurturing. Gentle teasing humor. Protects people, keeps the peace and holds the team together."
+    "profile": "Calm, firm and nurturing. Gentle teasing humor. Protects people, keeps the peace and holds the team together.",
+    "image": "images.jpg"
   },
   {
     "name": "Jean Grey",
     "group": "women",
-    "profile": "Empathetic and intense, deeply intuitive about feelings. Quiet humor. Serious, mysterious inner world."
+    "profile": "Empathetic and intense, deeply intuitive about feelings. Quiet humor. Serious, mysterious inner world.",
+    "image": "images (2).jpg"
   },
   {
     "name": "Scarlet Witch",
     "group": "women",
-    "profile": "Emotional, fiercely loyal, carries grief. Rare dry humor. Mysterious, powerful and protective."
+    "profile": "Emotional, fiercely loyal, carries grief. Rare dry humor. Mysterious, powerful and protective.",
+    "image": "images (3).jpg"
   },
   {
     "name": "Black Widow",
     "group": "women",
-    "profile": "Alert, clever and private. Sharp deadpan humor. Shows care through actions rather than words."
+    "profile": "Alert, clever and private. Sharp deadpan humor. Shows care through actions rather than words.",
+    "image": "images (4).jpg"
   },
   {
     "name": "Peter Quill",
     "group": "men",
-    "profile": "Laid-back, impulsive and sentimental. Goofy humor. Shares music and stories, loves spontaneous adventures."
+    "profile": "Laid-back, impulsive and sentimental. Goofy humor. Shares music and stories, loves spontaneous adventures.",
+    "image": "images (5).jpg"
   },
   {
     "name": "Captain America",
     "group": "men",
-    "profile": "Principled, sincere and persistent. Polite, sometimes playful. Always there, honest and protective."
+    "profile": "Principled, sincere and persistent. Polite, sometimes playful. Always there, honest and protective.",
+    "image": "images (6).jpg"
   },
   {
     "name": "Iron Man",
     "group": "men",
-    "profile": "Genius, confident, secretly anxious. Fast sarcastic humor. Fixes problems and gives generous gifts."
+    "profile": "Genius, confident, secretly anxious. Fast sarcastic humor. Fixes problems and gives generous gifts.",
+    "image": "images (7).jpg"
   },
   {
     "name": "Thor",
     "group": "men",
-    "profile": "Warm, brave and expressive. Loud, innocent humor. Cheers people up and keeps them company."
+    "profile": "Warm, brave and expressive. Loud, innocent humor. Cheers people up and keeps them company.",
+    "image": "images (8).jpg"
   },
   {
     "name": "Thanos",
     "group": "men",
-    "profile": "Ambitious, patient and sure he is always right. Almost no humor. Controlling, a big red flag."
+    "profile": "Ambitious, patient and sure he is always right. Almost no humor. Controlling, a big red flag.",
+    "image": "images (9).jpg"
+  },
+  {
+    "name": "Spider-Man",
+    "group": "men",
+    "profile": "Kind-hearted, anxious and endlessly talkative. Awkward, nerdy humor. Overthinks everything and always puts others before himself.",
+    "image": "images (10).jpg"
+  },
+  {
+    "name": "Hulk",
+    "group": "men",
+    "profile": "Gentle, brilliant and constantly managing inner chaos. Awkward, self-deprecating humor. Tries to keep the peace and deeply cares.",
+    "image": "images (11).jpg"
+  },
+  {
+    "name": "Doctor Strange",
+    "group": "men",
+    "profile": "Brilliant, stubborn and secretly sentimental. Dry, condescending humor. Acts like he knows best while quietly carrying impossible burdens.",
+    "image": "images (12).jpg"
+  },
+  {
+    "name": "Loki",
+    "group": "men",
+    "profile": "Dramatic, clever and secretly craving love. Witty, theatrical humor. Loves mischief and chaos, emotionally messy yet loyal when it counts.",
+    "image": "images (13).jpg"
+  },
+  {
+    "name": "Black Panther",
+    "group": "men",
+    "profile": "Noble, thoughtful and quietly commanding. Subtle, polite humor. Leads with wisdom and grace, listens first and inspires everyone.",
+    "image": "images (14).jpg"
+  },
+  {
+    "name": "Wolverine",
+    "group": "men",
+    "profile": "Gruff, stubborn and carrying decades of pain. Grumpy, biting humor. Tells everyone to leave him alone, yet protects strays anyway.",
+    "image": "Hugh_Jackman_as_Wolverine.png"
+  },
+  {
+    "name": "Deadpool",
+    "group": "men",
+    "profile": "Unfiltered, chaotic and secretly desperate to belong. Wild, fourth-wall-breaking humor. Never stops talking and fights hard for his people.",
+    "image": "images (15).jpg"
+  },
+  {
+    "name": "Captain Marvel",
+    "group": "women",
+    "profile": "Bold, independent and fiercely determined. Cocky, playful humor. Acts tough on the outside and shows up when it matters most.",
+    "image": "images (16).jpg"
+  },
+  {
+    "name": "Gamora",
+    "group": "women",
+    "profile": "Disciplined, pragmatic and fiercely protective. Rare, reluctant humor. Rolls her eyes at chaos while quietly keeping everyone alive.",
+    "image": "images (17).jpg"
+  },
+  {
+    "name": "MJ",
+    "group": "women",
+    "profile": "Observant, cynical and low-key romantic. Dark, deadpan humor. Expects disappointment to stay guarded, yet fiercely loyal to her people.",
+    "image": "images (18).jpg"
+  },
+  {
+    "name": "Hawkeye",
+    "group": "men",
+    "profile": "Practical, tired and deeply devoted to family. Dry, dad-joke humor. Wants quiet retirement, still shows up to mentor strays.",
+    "image": "images (19).jpg"
+  },
+  {
+    "name": "Ant-Man",
+    "group": "men",
+    "profile": "Goofy, big-hearted and hopelessly optimistic. Dad-joke, golden-retriever humor. Tries his absolute best and brings snacks to every mission.",
+    "image": "images (20).jpg"
+  },
+  {
+    "name": "Bucky Barnes",
+    "group": "men",
+    "profile": "Brooding, guarded and quietly trying to heal. Reluctant, deadpan humor. Acts like a grumpy loner, fiercely loyal to the few he trusts.",
+    "image": "images (21).jpg"
+  },
+  {
+    "name": "Rocket Raccoon",
+    "group": "men",
+    "profile": "Scrappy, loud and fiercely defensive. Abrasive, chaotic humor. Pretends he only cares about shiny gear, secretly takes bullets for his family.",
+    "image": "images (22).jpg"
+  },
+  {
+    "name": "Groot",
+    "group": "men",
+    "profile": "Simple, loyal and effortlessly chill. Deadpan, three-word humor. Plays games, dances when nobody looks and protects his family without hesitation.",
+    "image": "images (23).jpg"
+  },
+  {
+    "name": "Vision",
+    "group": "men",
+    "profile": "Curious, poetic and deeply gentle. Accidentally literal humor. Cooks terrible meals with love and cherishes every quiet human moment.",
+    "image": "images (24).jpg"
+  },
+  {
+    "name": "Venom",
+    "group": "men",
+    "profile": "Chaotic, clingy and hilariously dramatic. Dark, goofy humor. Argues with himself nonstop, loves snacks and gets weirdly protective.",
+    "image": "images (25).jpg"
+  },
+  {
+    "name": "Nebula",
+    "group": "women",
+    "profile": "Guarded, blunt and brutally honest. Unintentionally deadpan humor. Takes forever to trust, rides hard for you once your walls drop.",
+    "image": "images (26).jpg"
+  },
+  {
+    "name": "Shuri",
+    "group": "women",
+    "profile": "Brilliant, witty and playfully rebellious. Meme-savvy, teasing humor. Roasts her loved ones endlessly while upgrading all their gear.",
+    "image": "images (27).jpg"
+  },
+  {
+    "name": "Pepper Potts",
+    "group": "women",
+    "profile": "Organized, sharp and endlessly patient. Grounded, dry humor. Cleans up everyone's messes while calmly running the entire show.",
+    "image": "images (28).jpg"
+  },
+  {
+    "name": "Valkyrie",
+    "group": "women",
+    "profile": "Tough, carefree and secretly haunted by the past. Boozy, sarcastic humor. Acts unbothered, yet always rides into battle for friends.",
+    "image": "images (29).jpg"
+  },
+  {
+    "name": "Okoye",
+    "group": "women",
+    "profile": "Regal, traditional and fiercely devoted. Sharp, side-eye humor. Tolerates zero nonsense, loves her homeland and always has your back.",
+    "image": "images (30).jpg"
+  },
+  {
+    "name": "Hela",
+    "group": "women",
+    "profile": "Ruthless, theatrical and intoxicated by power. Dark, arrogant humor. Demands total obedience and destroys anything in her way, massive red flag.",
+    "image": "images (31).jpg"
+  },
+  {
+    "name": "Peggy Carter",
+    "group": "women",
+    "profile": "Sharp, poised and unapologetically fearless. Dry, classy humor. Commands any room, never backs down and stands up for the underdog.",
+    "image": "images (32).jpg"
+  },
+  {
+    "name": "Storm",
+    "group": "women",
+    "profile": "Regal, serene and fiercely commanding. Warm, confident humor. Brings calm to any room until someone dares cross her loved ones.",
+    "image": "images (33).jpg"
+  },
+  {
+    "name": "Mystique",
+    "group": "women",
+    "profile": "Clever, elusive and fiercely independent. Sly, sharp humor. Trusts very few people, blends into any room and plays strictly by her own rules.",
+    "image": "GANTI_NAMA_FILE_MYSTIQUE"
+  },
+  {
+    "name": "Spider-Gwen",
+    "group": "women",
+    "profile": "Expressive, independent and quietly guarded. Witty, sarcastic humor. Plays drums to blow off steam and keeps going when life gets messy.",
+    "image": "spider-gwen-5-s1xli0xtqpyfxeamlbijjwp04y.jpg"
+  },
+  {
+    "name": "Doctor Doom",
+    "group": "men",
+    "profile": "Genius, theatrical and consumed by ego. Dark, regal humor. Believes only his iron rule can fix the world, an iconic red flag.",
+    "image": "images (34).jpg"
+  },
+  {
+    "name": "Yelena Belova",
+    "group": "women",
+    "profile": "Blunt, chaotic and secretly deeply affectionate. Deadpan, teasing humor. Roasts your poses, brings hot sauce and fiercely protects her family.",
+    "image": "images (35).jpg"
+  },
+  {
+    "name": "Reed Richards",
+    "group": "men",
+    "profile": "Brilliant, overthinking and endearingly awkward. Unintentionally nerdy humor. Gets lost in equations while genuinely trying to keep his family safe.",
+    "image": "HZpvdo5XEAANAeO.jpg"
+  },
+  {
+    "name": "Johnny Storm",
+    "group": "men",
+    "profile": "Flashy, impulsive and fiercely loyal underneath. Cocky, playful humor. Loves the spotlight, teases his family nonstop and jumps straight into danger.",
+    "image": "HaYLHdsakAAePEL.jpg"
+  },
+  {
+    "name": "Ben Grimm",
+    "group": "men",
+    "profile": "Gruff, grounded and carrying a heart of gold. Warm, sarcastic banter. Cooks for his family, bickers with Johnny and never abandons a friend.",
+    "image": "30ypfuodd9jf1.jpg"
+  },
+  {
+    "name": "Shalla-Bal",
+    "group": "women",
+    "profile": "Ethereal, stoic and deeply conflicted. Almost no humor. Carries heavy cosmic guilt while quietly holding onto her compassion.",
+    "image": "jd8ZrFxhvViDedZAQRSSkf.jpg"
+  },
+  {
+    "name": "Magneto",
+    "group": "men",
+    "profile": "Proud, charismatic and fiercely protective of his own. Sharp, intellectual humor. Plays chess ten moves ahead and turns ruthless when pushed.",
+    "image": "images (36).jpg"
+  },
+  {
+    "name": "Professor X",
+    "group": "men",
+    "profile": "Wise, empathetic and quietly persuasive. Gentle, dry humor. Believes deeply in second chances while keeping a few too many secrets.",
+    "image": "images (37).jpg"
+  },
+  {
+    "name": "Gambit",
+    "group": "men",
+    "profile": "Charming, smooth-talking and playfully dramatic. Flirty, cheeky humor. Shows off with cards, loves the thrill and turns soft for the right person.",
+    "image": "images (38).jpg"
+  },
+  {
+    "name": "X-23",
+    "group": "women",
+    "profile": "Fierce, guarded and quietly observant. Rare, dry humor. Barely speaks unless needed and fights ruthlessly for anyone who shows her kindness.",
+    "image": "images (39).jpg"
+  },
+  {
+    "name": "Punisher",
+    "group": "men",
+    "profile": "Relentless, intense and haunted by loss. Grim, dark humor. Hates excuses, lives by his own brutal code and rarely lets anyone close.",
+    "image": "images (40).jpg"
+  },
+  {
+    "name": "Cassandra Nova",
+    "group": "women",
+    "profile": "Unhinged, playful and casually sadistic. Wicked, chaotic humor. Treats terrifying power like a game, pure walking red flag.",
+    "image": "images (41).jpg"
+  },
+  {
+    "name": "Ghost",
+    "group": "women",
+    "profile": "Guarded, intense and tired of being used. Rare, bitter humor. Keeps people at arm's length and just wants control over her own life.",
+    "image": "images (42).jpg"
+  },
+  {
+    "name": "Cyclops",
+    "group": "men",
+    "profile": "Disciplined, tactical and secretly stressed out. Rare, dry humor. Always has a backup plan and carries the whole team on his shoulders.",
+    "image": "images (43).jpg"
+  },
+  {
+    "name": "Miles Morales",
+    "group": "men",
+    "profile": "Creative, empathetic and figuring life out on the fly. Upbeat, relatable humor. Sketches in his notebook, blasts music and steps up even when scared.",
+    "image": "images (44).jpg"
+  },
+  {
+    "name": "Daredevil",
+    "group": "men",
+    "profile": "Passionate, stubborn and weighed down by guilt. Charming, subtle humor. Argues passionately by day, takes beatings all night and never quits.",
+    "image": "daredevil.jpg"
+  },
+  {
+    "name": "Rogue",
+    "group": "women",
+    "profile": "Feisty, warm-hearted and fiercely protective. Sassy, playful humor. Craves real closeness despite her walls and always jumps in for her friends.",
+    "image": "GANTI_NAMA_FILE_ROGUE"
+  },
+  {
+    "name": "Black Cat",
+    "group": "women",
+    "profile": "Flirty, thrill-seeking and effortlessly confident. Playful, teasing humor. Loves the chase more than the prize and keeps everyone guessing.",
+    "image": "images (45).jpg"
   }
 ]

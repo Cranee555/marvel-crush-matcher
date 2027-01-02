@@ -9,7 +9,7 @@ from google import genai
 from google.genai import types
 from pydantic import BaseModel, Field
 
-from matcher import rank
+from matcher import CHARACTERS, rank
 
 load_dotenv()  # reads the .env file
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
@@ -88,7 +88,8 @@ def match(quiz: Quiz):
         ).text
         # Step 2: compare that description with every character
         names = rank(new_client, ideal, quiz.matchWith)
-        return {"name": names[0], "runnerUp": names[1], "why": ideal}
+        image = next(c["image"] for c in CHARACTERS if c["name"] == names[0])
+        return {"name": names[0], "runnerUp": names[1], "why": ideal, "image": image}
     except Exception as error:
         print("AI error:", error)
         raise HTTPException(502, "The AI is unavailable. Please try again.")

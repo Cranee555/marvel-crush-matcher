@@ -1,9 +1,10 @@
 """Find the character whose profile is closest to the user's ideal partner."""
 import json
 import math
-from functools import lru_cache
+from pathlib import Path
 
 EMBED_MODEL = "gemini-embedding-2"
+CACHE = Path("vectors.json")
 
 with open("characters.json", encoding="utf-8") as file:
     CHARACTERS = json.load(file)
@@ -14,9 +15,14 @@ def embed(client, text):
     return result.embeddings[0].values
 
 
-@lru_cache  # each profile is embedded once, then remembered
 def profile_vector(client_factory, name, profile):
-    return embed(client_factory(), f"title: {name} | text: {profile}")
+    """Embed a profile once and save it. A changed profile is embedded again."""
+    saved = json.loads(CACHE.read_text()) if CACHE.exists() else {}
+    key = f"{EMBED_MODEL}|title: {name} | text: {profile}"
+    if key not in saved:
+        saved[key] = embed(client_factory(), key.split("|", 1)[1])
+        CACHE.write_text(json.dumps(saved))
+    return saved[key]
 
 
 def cosine(a, b):

@@ -67,6 +67,12 @@ async function showResult() {
     app.querySelector("h2").textContent = result.name;
     why.textContent = result.why;
     runnerUp.textContent = `Runner-up: ${result.runnerUp}`;
+    const photo = new Image();
+    photo.className = "portrait";
+    photo.src = `characters/${result.image}`;
+    photo.alt = result.name;
+    photo.onerror = () => photo.remove(); // no file yet: show text only
+    app.querySelector("h2").after(photo);
     addButton(app, "Play again", () => (location.hash = "home"));
   } catch (error) {
     app.innerHTML = `<h2>The AI didn't answer.</h2>`;

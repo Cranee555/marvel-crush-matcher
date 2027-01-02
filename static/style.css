@@ -37,3 +37,6 @@ button:hover, button:focus-visible { background: var(--red); border-color: var(-
 @media (max-width: 1000px) {
   .sticker { display: none; }
 }
+
+/* Result photo: change the size here */
+.portrait { display: block; width: min(280px, 80%); height: auto; margin: 0 auto 16px; }
