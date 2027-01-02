@@ -52,6 +52,28 @@ function showFollowup(n) {
   addButton(app, "Go back", () => history.back(), "back");
 }
 
+async function showResult() {
+  app.innerHTML = `<h2>Finding your match...</h2>`;
+  try {
+    const response = await fetch("/api/match", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ...answers, followups: followupAnswers }),
+    });
+    if (!response.ok) throw new Error(response.status);
+    const result = await response.json();
+    app.innerHTML = `<p>Your Marvel crush is</p><h2></h2><p></p><p></p>`;
+    const [, why, runnerUp] = app.querySelectorAll("p");
+    app.querySelector("h2").textContent = result.name;
+    why.textContent = result.why;
+    runnerUp.textContent = `Runner-up: ${result.runnerUp}`;
+    addButton(app, "Play again", () => (location.hash = "home"));
+  } catch (error) {
+    app.innerHTML = `<h2>The AI didn't answer.</h2>`;
+    addButton(app, "Try again", showResult);
+  }
+}
+
 function render() {
   const page = location.hash.slice(1);
   const n = Number(page.slice(1)) - 1;
@@ -69,8 +91,7 @@ function render() {
   } else if (page.startsWith("f") && followups[n]) {
     showFollowup(n);
   } else if (page === "result" && followupAnswers.length) {
-    app.innerHTML = `<h2>All done!</h2><p>Next step: finding your match.</p>`;
-    console.log(answers, followupAnswers);
+    showResult();
   } else {
     app.innerHTML = `<h1>MARVEL</h1><div class="script">Crush Matcher</div>
       <p>Answer a few questions and find out who your heart picks.<br>Who should we match you with?</p>

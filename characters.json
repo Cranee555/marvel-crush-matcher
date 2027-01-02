@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Kate Bishop",
+    "group": "women",
+    "profile": "Enthusiastic, daring and optimistic. Blurts out jokes, jumps into adventures and helps before being asked."
+  },
+  {
+    "name": "Sue Storm",
+    "group": "women",
+    "profile": "Calm, firm and nurturing. Gentle teasing humor. Protects people, keeps the peace and holds the team together."
+  },
+  {
+    "name": "Jean Grey",
+    "group": "women",
+    "profile": "Empathetic and intense, deeply intuitive about feelings. Quiet humor. Serious, mysterious inner world."
+  },
+  {
+    "name": "Scarlet Witch",
+    "group": "women",
+    "profile": "Emotional, fiercely loyal, carries grief. Rare dry humor. Mysterious, powerful and protective."
+  },
+  {
+    "name": "Black Widow",
+    "group": "women",
+    "profile": "Alert, clever and private. Sharp deadpan humor. Shows care through actions rather than words."
+  },
+  {
+    "name": "Peter Quill",
+    "group": "men",
+    "profile": "Laid-back, impulsive and sentimental. Goofy humor. Shares music and stories, loves spontaneous adventures."
+  },
+  {
+    "name": "Captain America",
+    "group": "men",
+    "profile": "Principled, sincere and persistent. Polite, sometimes playful. Always there, honest and protective."
+  },
+  {
+    "name": "Iron Man",
+    "group": "men",
+    "profile": "Genius, confident, secretly anxious. Fast sarcastic humor. Fixes problems and gives generous gifts."
+  },
+  {
+    "name": "Thor",
+    "group": "men",
+    "profile": "Warm, brave and expressive. Loud, innocent humor. Cheers people up and keeps them company."
+  },
+  {
+    "name": "Thanos",
+    "group": "men",
+    "profile": "Ambitious, patient and sure he is always right. Almost no humor. Controlling, a big red flag."
+  }
+]
